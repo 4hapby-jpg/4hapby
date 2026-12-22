@@ -1,0 +1,207 @@
+@charset "utf-8";
+
+html {
+    scroll-behavior: smooth;
+}
+
+@font-face {
+    font-family: "ImperialScript-Regular";
+    src: url(font/ImperialScript-Regular.ttf);
+}
+
+/* :root {
+    --main-color: red;
+    --sub-color: orange;
+    --background-color: yellow;
+    --text-color: green;
+    --point: blue;
+} */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'pretendard';
+
+}
+
+li {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    vertical-align: top;
+}
+
+button {
+    cursor: pointer;
+}
+
+body {
+    background-color: #0B1220;
+    color: #f0f3f8;
+}
+
+.container {
+    width: 1530px;
+    margin: auto;
+}
+
+h1 {
+    font-size: 100px;
+    font-weight: 500;
+    text-align: center;
+    padding: 50px 0;
+    letter-spacing: 7px;
+}
+
+h1>a {
+    font-family: ImperialScript-Regular;
+}
+
+nav {
+    
+    width: 100%;
+    height: 60px;
+}
+
+nav>ul {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 18px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+nav>ul>li>a {
+    transition: all 0.2s;
+}
+
+nav>ul>li>a:hover {
+    color: #2563EB;
+}
+
+.ment {
+    text-align: center;
+    margin: 50px;
+    font-size: 28px;
+    line-height: 1.5;
+    font-weight: 500px;
+    letter-spacing: 0.5px;
+}
+
+.ment>strong {
+    color: #2563EB;
+}
+
+section {
+    margin-bottom: 50px;
+}
+
+section>h2 {
+    text-align: center;
+    font-size: 26px;
+    padding: 40px 0;
+}
+
+section>ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px 10px;
+
+}
+
+section>ul>li {
+    width: 375px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+section .img-wrap {
+    overflow: hidden;
+    border-radius: 4px;
+}
+
+section .img-wrap>img {
+    border-radius: 4px;
+    transition: all 0.3s;
+}
+
+section img:hover {
+    transform: scale(1.03);
+    transition: 0.5s;
+}
+
+.more-button-wrap {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.more-button-wrap>a {
+    background-color: #2563EB;
+    padding: 8px 40px;
+    border-radius: 8px;
+    color: #f0f3f8;
+    font-size: 14px;
+    font-weight: 600;
+    
+
+}
+
+.more-button-wrap>a:hover {
+    background-color: rgb(39, 52, 160);
+}
+
+footer {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    font-size: 14px;
+    text-shadow: 0 0 2px black;
+}
+
+.top-button {
+    position: fixed;
+    bottom: 50px;
+    right: 20px;
+    border-radius: 40px;
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-color: initial;
+    background-color: rgb(192, 192, 192);
+}
+
+.top-button>img {
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+    border-radius: 50%;
+    transition: 0.5s;
+}
+
+.top-button:hover{
+    background-color: rgb(107, 107, 107);
+}
+
+.fixed{
+    position: fixed;
+    top: 0;left: 0;
+    width: 100%;height: 60px;
+    z-index: 100;
+}
